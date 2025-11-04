@@ -1,0 +1,35 @@
+.form-cadastro{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #1567be;
+    border-radius: 8px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.501);
+    color: white;
+    width: 1000px;
+    padding: 20px;
+}
+.container-cadastro{
+    display: flex;
+    flex-direction: column;
+    background-color: #37577a;
+    padding: 10px;
+    border-radius: black;
+    color: white;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #37577a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.dados{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
